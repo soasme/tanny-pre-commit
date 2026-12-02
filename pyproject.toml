@@ -1,0 +1,12 @@
+[project]
+name = "tanny-pre-commit"
+version = "0.3.0"
+description = "Run Tanny from pre-commit, installed from its wheel."
+dependencies = ["tanny==0.3.0"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = []

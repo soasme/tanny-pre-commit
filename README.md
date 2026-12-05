@@ -6,7 +6,7 @@ It installs Tanny's prebuilt wheel, so it needs no Rust toolchain.
 ```yaml
 repos:
   - repo: https://github.com/soasme/tanny-pre-commit
-    rev: v0.4.0
+    rev: v0.5.0
     hooks:
       - id: tanny
         args: [--root, src/]

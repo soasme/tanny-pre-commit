@@ -1,8 +1,8 @@
 [project]
 name = "tanny-pre-commit"
-version = "0.5.1"
+version = "0.6.0"
 description = "Run Tanny from pre-commit, installed from its wheel."
-dependencies = ["tanny==0.5.1"]
+dependencies = ["tanny==0.6.0"]
 
 [build-system]
 requires = ["setuptools>=64"]
